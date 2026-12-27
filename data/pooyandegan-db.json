@@ -1,0 +1,3171 @@
+{
+  "version": 4,
+  "grades": [
+    {
+      "id": "10",
+      "title": "پایه دهم",
+      "description": "دروس تخصصی کامپیوتر، پایه، غیرفنی و عمومی پایه دهم هنرستان پویندگان",
+      "posterUrl": "/assets/posters/grade-10-poster.webp",
+      "sortOrder": 1,
+      "isPublished": true
+    },
+    {
+      "id": "11",
+      "title": "پایه یازدهم",
+      "description": "دروس تخصصی کامپیوتر، پایه، غیرفنی و عمومی پایه یازدهم هنرستان پویندگان",
+      "posterUrl": "/assets/posters/grade-11-poster.webp",
+      "sortOrder": 2,
+      "isPublished": true
+    }
+  ],
+  "subjectCategories": [
+    {
+      "id": "specialized",
+      "title": "دروس تخصصی کامپیوتر",
+      "defaultStructureType": "module",
+      "sortOrder": 1,
+      "isPublished": true
+    },
+    {
+      "id": "basic",
+      "title": "دروس پایه",
+      "defaultStructureType": "module",
+      "sortOrder": 2,
+      "isPublished": true
+    },
+    {
+      "id": "non_technical",
+      "title": "دروس غیرفنی",
+      "defaultStructureType": "module",
+      "sortOrder": 3,
+      "isPublished": true
+    },
+    {
+      "id": "general",
+      "title": "دروس عمومی",
+      "defaultStructureType": "chapter",
+      "sortOrder": 4,
+      "isPublished": true
+    }
+  ],
+  "subjects": [
+    {
+      "id": "g10-it-services",
+      "gradeId": "10",
+      "category": "specialized",
+      "structureType": "module",
+      "title": "ارائه‌دهنده خدمات رایانه‌ای",
+      "description": "مجموعه نرم‌افزارهای اداری، واژه‌پرداز، صفحه‌گسترده، ارائه مطلب، پایگاه داده ساده و خدمات رایانه‌ای.",
+      "accentColor": "#2878C8",
+      "icon": "MonitorCog",
+      "imageUrl": "/assets/subjects/g10-it-services.svg",
+      "defaultDurationMinutes": 12,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 1,
+      "units": [
+        {
+          "id": "g10-it-services-m1",
+          "number": 1,
+          "title": "پودمان اول: واژه‌پرداز حرفه‌ای (Word)",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-it-services-m2",
+          "number": 2,
+          "title": "پودمان دوم: صفحه‌گسترده و محاسبات (Excel)",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-it-services-m3",
+          "number": 3,
+          "title": "پودمان سوم: ارائه مطلب (PowerPoint)",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-it-services-m4",
+          "number": 4,
+          "title": "پودمان چهارم: پایگاه داده ساده و فرم‌ها (Access)",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-it-services-m5",
+          "number": 5,
+          "title": "پودمان پنجم: مدیریت زمان و خدمات آنلاین اداری",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g10-maintenance",
+      "gradeId": "10",
+      "category": "specialized",
+      "structureType": "module",
+      "title": "نگهداری سیستم‌های رایانه‌ای",
+      "description": "مونتاژ سخت‌افزار، نصب سیستم‌عامل، عیب‌یابی، درایورها و نگهداری پیشگیرانه در کارگاه.",
+      "accentColor": "#20A477",
+      "icon": "Wrench",
+      "imageUrl": "/assets/subjects/g10-maintenance.svg",
+      "defaultDurationMinutes": 12,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 2,
+      "units": [
+        {
+          "id": "g10-maint-m1",
+          "number": 1,
+          "title": "قطعات سخت‌افزاری و مونتاژ",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-maint-m2",
+          "number": 2,
+          "title": "نصب سیستم‌عامل و درایورها",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-maint-m3",
+          "number": 3,
+          "title": "نرم‌افزارهای کاربردی و امنیتی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-maint-m4",
+          "number": 4,
+          "title": "پشتیبان‌گیری و بازیابی اطلاعات",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-maint-m5",
+          "number": 5,
+          "title": "عیب‌یابی و نگهداری سیستم",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "hard",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g10-foundation",
+      "gradeId": "10",
+      "category": "specialized",
+      "structureType": "module",
+      "title": "دانش فنی پایه",
+      "description": "سیستم‌های اعداد، منطق دیجیتال، الگوریتم، شبکه‌های مقدماتی و مبانی سخت‌افزار و هوش مصنوعی.",
+      "accentColor": "#172B4D",
+      "icon": "Cpu",
+      "imageUrl": "/assets/subjects/g10-foundation.svg",
+      "defaultDurationMinutes": 12,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 3,
+      "units": [
+        {
+          "id": "g10-fd-m1",
+          "number": 1,
+          "title": "سیستم‌های اعداد و منطق دیجیتال",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-fd-m2",
+          "number": 2,
+          "title": "الکترونیک پایه و مدارهای منطقی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-fd-m3",
+          "number": 3,
+          "title": "ساختار داخلی رایانه و گذرگاه‌ها",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-fd-m4",
+          "number": 4,
+          "title": "الگوریتم و فلوچارت",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-fd-m5",
+          "number": 5,
+          "title": "مبانی فناوری اطلاعات و ایمنی کارگاه",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "hard",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g10-math-1",
+      "gradeId": "10",
+      "category": "basic",
+      "structureType": "module",
+      "title": "ریاضی ۱",
+      "description": "مجموعه‌ها، توان و رادیکال، تابع، معادلات و مثلثات کاربردی پایه دهم.",
+      "accentColor": "#3B82C4",
+      "icon": "Sigma",
+      "imageUrl": "/assets/subjects/g10-math-1.svg",
+      "defaultDurationMinutes": 12,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 4,
+      "units": [
+        {
+          "id": "g10-math-1-m1",
+          "number": 1,
+          "title": "پودمان اول: مجموعه‌ها و اعداد حقیقی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-math-1-m2",
+          "number": 2,
+          "title": "پودمان دوم: توان و رادیکال",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-math-1-m3",
+          "number": 3,
+          "title": "پودمان سوم: توابع و معادله خط",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-math-1-m4",
+          "number": 4,
+          "title": "پودمان چهارم: نسبت‌های مثلثاتی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-math-1-m5",
+          "number": 5,
+          "title": "پودمان پنجم: آمار و احتمال مقدماتی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "hard",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g10-physics",
+      "gradeId": "10",
+      "category": "basic",
+      "structureType": "module",
+      "title": "فیزیک",
+      "description": "اندازه‌گیری، کار و انرژی، ویژگی‌های مواد، دما و گرما و قانون اهم.",
+      "accentColor": "#2878C8",
+      "icon": "Atom",
+      "imageUrl": "/assets/subjects/g10-physics.svg",
+      "defaultDurationMinutes": 12,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 5,
+      "units": [
+        {
+          "id": "g10-physics-m1",
+          "number": 1,
+          "title": "پودمان اول: فیزیک و اندازه‌گیری",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-physics-m2",
+          "number": 2,
+          "title": "پودمان دوم: کار، انرژی و توان",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-physics-m3",
+          "number": 3,
+          "title": "پودمان سوم: ویژگی‌های فیزیکی مواد",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-physics-m4",
+          "number": 4,
+          "title": "پودمان چهارم: دما و گرما",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-physics-m5",
+          "number": 5,
+          "title": "پودمان پنجم: الکتریسیته و قانون اهم",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "hard",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g10-workplace",
+      "gradeId": "10",
+      "category": "non_technical",
+      "structureType": "module",
+      "title": "الزامات محیط کار",
+      "description": "ایمنی، بهداشت حرفه‌ای، ارگونومی کار با رایانه و اخلاق حرفه‌ای.",
+      "accentColor": "#C88424",
+      "icon": "Briefcase",
+      "imageUrl": "/assets/subjects/g10-workplace.svg",
+      "defaultDurationMinutes": 10,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 6,
+      "units": [
+        {
+          "id": "g10-workplace-m1",
+          "number": 1,
+          "title": "پودمان اول: ایمنی و بهداشت کارگاه",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-workplace-m2",
+          "number": 2,
+          "title": "پودمان دوم: ارگونومی و سلامت کار با رایانه",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-workplace-m3",
+          "number": 3,
+          "title": "پودمان سوم: قوانین کار و حقوق حرفه‌ای",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-workplace-m4",
+          "number": 4,
+          "title": "پودمان چهارم: کار تیمی و ارتباط مؤثر",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-workplace-m5",
+          "number": 5,
+          "title": "پودمان پنجم: محیط زیست و پسماند الکترونیک",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g10-dini-1",
+      "gradeId": "10",
+      "category": "general",
+      "structureType": "chapter",
+      "title": "دینی ۱",
+      "description": "هدف زندگی، شناخت خود، هدایت الهی و مبانی اعتقادی و اخلاقی پایه دهم.",
+      "accentColor": "#20A477",
+      "icon": "BookOpen",
+      "imageUrl": "/assets/subjects/g10-dini-1.svg",
+      "defaultDurationMinutes": 8,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 7,
+      "units": [
+        {
+          "id": "g10-dini-1-ch1",
+          "number": 1,
+          "title": "فصل اول: هدف زندگی و شناخت انسان",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-dini-1-ch2",
+          "number": 2,
+          "title": "فصل دوم: هدایت الهی و معنویت",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g10-farsi-1",
+      "gradeId": "10",
+      "category": "general",
+      "structureType": "chapter",
+      "title": "فارسی و نگارش ۱",
+      "description": "درک مطلب ادبی، آرایه‌های زبانی، املا و اصول نگارش بند و گزارش پایه دهم.",
+      "accentColor": "#3B82C4",
+      "icon": "FileText",
+      "imageUrl": "/assets/subjects/g10-farsi-1.svg",
+      "defaultDurationMinutes": 8,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 8,
+      "units": [
+        {
+          "id": "g10-farsi-1-ch1",
+          "number": 1,
+          "title": "فصل اول: ساختار جمله و آرایه‌های ادبی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-farsi-1-ch2",
+          "number": 2,
+          "title": "فصل دوم: اصول نگارش بند و متن رسمی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g10-media-literacy",
+      "gradeId": "10",
+      "category": "general",
+      "structureType": "chapter",
+      "title": "تفکر و سواد رسانه‌ای",
+      "description": "تحلیل پیام‌های رسانه‌ای، تشخیص اخبار جعلی و مصرف آگاهانه فضای مجازی.",
+      "accentColor": "#65A9E8",
+      "icon": "Radio",
+      "imageUrl": "/assets/subjects/g10-media-literacy.svg",
+      "defaultDurationMinutes": 8,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 9,
+      "units": [
+        {
+          "id": "g10-media-literacy-ch1",
+          "number": 1,
+          "title": "فصل اول: شناخت پیام رسانه‌ای",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-media-literacy-ch2",
+          "number": 2,
+          "title": "فصل دوم: رژیم مصرف رسانه و حریم خصوصی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g10-english-1",
+      "gradeId": "10",
+      "category": "general",
+      "structureType": "chapter",
+      "title": "زبان ۱",
+      "description": "واژگان پایه، گرامر زمان‌های اصلی، درک مطلب و اصطلاحات کاربردی زبان انگلیسی دهم.",
+      "accentColor": "#1E4068",
+      "icon": "Languages",
+      "imageUrl": "/assets/subjects/g10-english-1.svg",
+      "defaultDurationMinutes": 8,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 10,
+      "units": [
+        {
+          "id": "g10-english-1-ch1",
+          "number": 1,
+          "title": "فصل اول: Saving Nature & Future Tense",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g10-english-1-ch2",
+          "number": 2,
+          "title": "فصل دوم: Wonders of Creation & Adjectives",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g11-web-design",
+      "gradeId": "11",
+      "category": "specialized",
+      "structureType": "module",
+      "title": "طراحی سایت",
+      "description": "HTML، CSS، طراحی واکنش‌گرا، جاوااسکریپت مقدماتی و انتشار وب‌سایت.",
+      "accentColor": "#2878C8",
+      "icon": "Globe",
+      "imageUrl": "/assets/subjects/g11-web-design.svg",
+      "defaultDurationMinutes": 12,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 1,
+      "units": [
+        {
+          "id": "g11-webd-m1",
+          "number": 1,
+          "title": "HTML و ساختار صفحه",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-webd-m2",
+          "number": 2,
+          "title": "CSS و چیدمان واکنش‌گرا",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-webd-m3",
+          "number": 3,
+          "title": "مبانی جاوااسکریپت",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-webd-m4",
+          "number": 4,
+          "title": "تعامل با کاربر و اعتبارسنجی فرم‌ها",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-webd-m5",
+          "number": 5,
+          "title": "انتشار و بهینه‌سازی وب‌سایت",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "hard",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g11-content-creation",
+      "gradeId": "11",
+      "category": "specialized",
+      "structureType": "module",
+      "title": "تولید محتوا",
+      "description": "ویرایش تصویر (Photoshop)، گرافیک برداری، تدوین ویدئو، صداگذاری و تولید محتوای دیجیتال.",
+      "accentColor": "#172B4D",
+      "icon": "Palette",
+      "imageUrl": "/assets/subjects/g11-content-creation.svg",
+      "defaultDurationMinutes": 12,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 2,
+      "units": [
+        {
+          "id": "g11-cc-m1",
+          "number": 1,
+          "title": "پودمان اول: مبانی تصویر و رنگ در فتوشاپ",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-cc-m2",
+          "number": 2,
+          "title": "پودمان دوم: کار با لایه‌ها و ابزارهای انتخاب",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-cc-m3",
+          "number": 3,
+          "title": "پودمان سوم: طراحی گرافیک برداری (Vector)",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-cc-m4",
+          "number": 4,
+          "title": "پودمان چهارم: تدوین ویدئو و صدا",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-cc-m5",
+          "number": 5,
+          "title": "پودمان پنجم: سناریونویسی و انتشار محتوا",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "hard",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g11-chemistry",
+      "gradeId": "11",
+      "category": "basic",
+      "structureType": "module",
+      "title": "شیمی",
+      "description": "ساختار اتم، پیوندهای شیمیایی، نیمه‌رساناها، خوردگی، باتری‌ها و پلیمرها.",
+      "accentColor": "#20A477",
+      "icon": "FlaskConical",
+      "imageUrl": "/assets/subjects/g11-chemistry.svg",
+      "defaultDurationMinutes": 10,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 3,
+      "units": [
+        {
+          "id": "g11-chemistry-m1",
+          "number": 1,
+          "title": "پودمان اول: ساختار اتم و نیمه‌رساناها",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-chemistry-m2",
+          "number": 2,
+          "title": "پودمان دوم: پیوندهای شیمیایی و رسانایی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-chemistry-m3",
+          "number": 3,
+          "title": "پودمان سوم: واکنش‌های شیمیایی و خوردگی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-chemistry-m4",
+          "number": 4,
+          "title": "پودمان چهارم: انرژی شیمیایی و باتری‌ها",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-chemistry-m5",
+          "number": 5,
+          "title": "پودمان پنجم: پلیمرها و مواد مدرن",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "hard",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g11-math-2",
+      "gradeId": "11",
+      "category": "basic",
+      "structureType": "module",
+      "title": "ریاضی ۲",
+      "description": "معادله درجه دوم، لگاریتم، دنباله‌ها، آمار تحلیلی و حد پایه.",
+      "accentColor": "#3B82C4",
+      "icon": "Sigma",
+      "imageUrl": "/assets/subjects/g11-math-2.svg",
+      "defaultDurationMinutes": 12,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 4,
+      "units": [
+        {
+          "id": "g11-math-2-m1",
+          "number": 1,
+          "title": "پودمان اول: معادله درجه دوم و سهمی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-math-2-m2",
+          "number": 2,
+          "title": "پودمان دوم: لگاریتم و توابع نمایی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-math-2-m3",
+          "number": 3,
+          "title": "پودمان سوم: دنباله‌های حسابی و هندسی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-math-2-m4",
+          "number": 4,
+          "title": "پودمان چهارم: آمار تحلیلی و پراکندگی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-math-2-m5",
+          "number": 5,
+          "title": "پودمان پنجم: آشنایی با حد و نرخ تغییر",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "hard",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g11-entrepreneurship",
+      "gradeId": "11",
+      "category": "non_technical",
+      "structureType": "module",
+      "title": "کارآفرینی",
+      "description": "ایده‌پردازی، مدل کسب‌وکار (BMC)، مدیریت پروژه و بازاریابی دیجیتال.",
+      "accentColor": "#C88424",
+      "icon": "Rocket",
+      "imageUrl": "/assets/subjects/g11-entrepreneurship.svg",
+      "defaultDurationMinutes": 10,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 5,
+      "units": [
+        {
+          "id": "g11-entrepreneurship-m1",
+          "number": 1,
+          "title": "پودمان اول: فرصت‌شناسی و ایده‌پردازی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-entrepreneurship-m2",
+          "number": 2,
+          "title": "پودمان دوم: بوم مدل کسب‌وکار و MVP",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-entrepreneurship-m3",
+          "number": 3,
+          "title": "پودمان سوم: مدیریت پروژه و تیم",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-entrepreneurship-m4",
+          "number": 4,
+          "title": "پودمان چهارم: بازاریابی دیجیتال",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-entrepreneurship-m5",
+          "number": 5,
+          "title": "پودمان پنجم: برنامه‌ریزی مالی ساده",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "hard",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g11-modern-tech",
+      "gradeId": "11",
+      "category": "non_technical",
+      "structureType": "module",
+      "title": "فناوری‌های نوین",
+      "description": "رایانش ابری، اینترنت اشیا (IoT)، هوش مصنوعی کاربردی و امنیت سایبری نوین.",
+      "accentColor": "#2878C8",
+      "icon": "Sparkles",
+      "imageUrl": "/assets/subjects/g11-modern-tech.svg",
+      "defaultDurationMinutes": 10,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 6,
+      "units": [
+        {
+          "id": "g11-modern-tech-m1",
+          "number": 1,
+          "title": "پودمان اول: رایانش ابری",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-modern-tech-m2",
+          "number": 2,
+          "title": "پودمان دوم: اینترنت اشیا (IoT)",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-modern-tech-m3",
+          "number": 3,
+          "title": "پودمان سوم: هوش مصنوعی در صنایع",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-modern-tech-m4",
+          "number": 4,
+          "title": "پودمان چهارم: امنیت سایبری نوین",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-modern-tech-m5",
+          "number": 5,
+          "title": "پودمان پنجم: آینده مشاغل فناوری",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g11-farsi-2",
+      "gradeId": "11",
+      "category": "general",
+      "structureType": "chapter",
+      "title": "فارسی و نگارش ۲",
+      "description": "تحلیل متون کهن و معاصر، دستور زبان پیشرفته و نگارش تحلیلی پایه یازدهم.",
+      "accentColor": "#3B82C4",
+      "icon": "FileText",
+      "imageUrl": "/assets/subjects/g11-farsi-2.svg",
+      "defaultDurationMinutes": 8,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 7,
+      "units": [
+        {
+          "id": "g11-farsi-2-ch1",
+          "number": 1,
+          "title": "فصل اول: گنجینه ادب و درک مطلب",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-farsi-2-ch2",
+          "number": 2,
+          "title": "فصل دوم: نگارش گزارشی و استدلالی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g11-environment",
+      "gradeId": "11",
+      "category": "general",
+      "structureType": "chapter",
+      "title": "انسان و محیط زیست",
+      "description": "آب، خاک، هوا، تنوع زیستی، انرژی‌های تجدیدپذیر و توسعه پایدار.",
+      "accentColor": "#20A477",
+      "icon": "Leaf",
+      "imageUrl": "/assets/subjects/g11-environment.svg",
+      "defaultDurationMinutes": 8,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 8,
+      "units": [
+        {
+          "id": "g11-environment-ch1",
+          "number": 1,
+          "title": "فصل اول: آب، هوا و منابع طبیعی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-environment-ch2",
+          "number": 2,
+          "title": "فصل دوم: توسعه پایدار و تنوع زیستی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g11-history",
+      "gradeId": "11",
+      "category": "general",
+      "structureType": "chapter",
+      "title": "تاریخ",
+      "description": "مرور تحولات تاریخ معاصر ایران و جهان با رویکرد تحلیلی و یادگیری ماندگار.",
+      "accentColor": "#C88424",
+      "icon": "Landmark",
+      "imageUrl": "/assets/subjects/g11-history.svg",
+      "defaultDurationMinutes": 8,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 9,
+      "units": [
+        {
+          "id": "g11-history-ch1",
+          "number": 1,
+          "title": "فصل اول: ایران در عصر قاجار و مشروطه",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-history-ch2",
+          "number": 2,
+          "title": "فصل دوم: تحولات معاصر ایران",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g11-dini-2",
+      "gradeId": "11",
+      "category": "general",
+      "structureType": "chapter",
+      "title": "دینی ۲",
+      "description": "امامت، مرجعیت، مسئولیت اجتماعی و سبک زندگی دینی پایه یازدهم.",
+      "accentColor": "#20A477",
+      "icon": "Scale",
+      "imageUrl": "/assets/subjects/g11-dini-2.svg",
+      "defaultDurationMinutes": 8,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 10,
+      "units": [
+        {
+          "id": "g11-dini-2-ch1",
+          "number": 1,
+          "title": "فصل اول: تداوم هدایت و ولایت",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        },
+        {
+          "id": "g11-dini-2-ch2",
+          "number": 2,
+          "title": "فصل دوم: اخلاق فردی و اجتماعی",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "id": "g11-english-2",
+      "gradeId": "11",
+      "category": "general",
+      "structureType": "chapter",
+      "title": "زبان ۲",
+      "description": "واژگان میانی، گرامر جملات، زمان حال کامل و مهارت خواندن پایه یازدهم.",
+      "accentColor": "#1E4068",
+      "icon": "Languages",
+      "imageUrl": "/assets/subjects/g11-english-2.svg",
+      "defaultDurationMinutes": 8,
+      "passScore": 60,
+      "isPublished": true,
+      "sortOrder": 11,
+      "units": [
+        {
+          "id": "g11-english-2-ch1",
+          "number": 1,
+          "title": "فصل اول: Understanding People & Present Perfect",
+          "description": "شامل دو آزمون شبیه‌ساز ترم مجزا برای درس اول زبان انگلیسی پایه یازدهم.",
+          "difficulty": "easy",
+          "isPublished": true,
+          "questions": [
+            {
+              "id": "g11-en1-t1-a1",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش A — معادل فارسی کلمه زیر را بنویسید:\n**Earn**",
+              "options": [],
+              "correct": [
+                "بدست آوردن"
+              ],
+              "acceptedAnswers": [
+                "به دست آوردن",
+                "کسب کردن",
+                "درآمد داشتن",
+                "به دست اوردن",
+                "بدست اوردن"
+              ],
+              "explanation": "معادل پاسخنامه: بدست آوردن (به دست آوردن / کسب کردن).",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "واژگان",
+                "بخش A",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-a2",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش A — معادل فارسی کلمه زیر را بنویسید:\n**scientists**",
+              "options": [],
+              "correct": [
+                "دانشمندان"
+              ],
+              "acceptedAnswers": [
+                "دانشمندها",
+                "دانشمند"
+              ],
+              "explanation": "معادل پاسخنامه: دانشمندان.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "واژگان",
+                "بخش A",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-a3",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش A — معادل فارسی عبارت زیر را بنویسید:\n**a laboratory**",
+              "options": [],
+              "correct": [
+                "آزمایشگاه"
+              ],
+              "acceptedAnswers": [
+                "یک آزمایشگاه",
+                "ازمایشگاه",
+                "یک ازمایشگاه"
+              ],
+              "explanation": "معادل پاسخنامه: آزمایشگاه.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "واژگان",
+                "بخش A",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-a4",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش A — معادل فارسی کلمه زیر را بنویسید:\n**invented**",
+              "options": [],
+              "correct": [
+                "اختراع"
+              ],
+              "acceptedAnswers": [
+                "اختراع کرد",
+                "اختراع شده",
+                "ابداع کرد",
+                "اختراع کردن"
+              ],
+              "explanation": "معادل پاسخنامه: اختراع (اختراع کرد / ابداع کرد).",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "واژگان",
+                "بخش A",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-a5",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش A — معادل فارسی عبارت زیر را بنویسید:\n**a building**",
+              "options": [],
+              "correct": [
+                "ساختمان"
+              ],
+              "acceptedAnswers": [
+                "یک ساختمان",
+                "ساختمانی"
+              ],
+              "explanation": "معادل پاسخنامه: ساختمان.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "واژگان",
+                "بخش A",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-a6",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش A — معادل فارسی کلمه زیر را بنویسید:\n**Development**",
+              "options": [],
+              "correct": [
+                "توسعه"
+              ],
+              "acceptedAnswers": [
+                "پیشرفت",
+                "توسعه یافتن",
+                "رشد"
+              ],
+              "explanation": "معادل پاسخنامه: توسعه.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "واژگان",
+                "بخش A",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-a7",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش A — معادل فارسی کلمه زیر را بنویسید:\n**success**",
+              "options": [],
+              "correct": [
+                "موفقیت"
+              ],
+              "acceptedAnswers": [
+                "کامیابی",
+                "پیروزی"
+              ],
+              "explanation": "معادل پاسخنامه: موفقیت.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "واژگان",
+                "بخش A",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-a8",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش A — معادل فارسی عبارت زیر را بنویسید:\n**grow up**",
+              "options": [],
+              "correct": [
+                "رشد"
+              ],
+              "acceptedAnswers": [
+                "رشد کردن",
+                "بزرگ شدن",
+                "قد کشیدن"
+              ],
+              "explanation": "معادل پاسخنامه: رشد (رشد کردن / بزرگ شدن).",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "واژگان",
+                "بخش A",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-a9",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش A — معادل فارسی عبارت زیر را بنویسید:\n**the experiment**",
+              "options": [],
+              "correct": [
+                "آزمایش"
+              ],
+              "acceptedAnswers": [
+                "ازمایش",
+                "آزمایش مورد نظر"
+              ],
+              "explanation": "معادل پاسخنامه: آزمایش.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "واژگان",
+                "بخش A",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-a10",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش A — معادل فارسی کلمه زیر را بنویسید:\n**Energetic**",
+              "options": [],
+              "correct": [
+                "پرانرژی"
+              ],
+              "acceptedAnswers": [
+                "پر انرژی",
+                "فعال",
+                "با انرژی",
+                "پرنشاط"
+              ],
+              "explanation": "معادل پاسخنامه: پرانرژی.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "واژگان",
+                "بخش A",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-b1",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "matching",
+              "text": "بخش B — جملات داده شده مربوط به کدام تصویر است؟ (`A`, `B`, `C`, `D`)",
+              "options": [
+                "Children grow up rapidly.",
+                "This helps us travel very fast to far places.",
+                "People use this to talk with someone in another place.",
+                "We use this to take and keep pictures very easily."
+              ],
+              "correct": [
+                "B",
+                "A",
+                "D",
+                "C"
+              ],
+              "imageUrls": [
+                {
+                  "label": "A",
+                  "url": "/assets/exam-media/g11-en1-pic-a.png"
+                },
+                {
+                  "label": "B",
+                  "url": "/assets/exam-media/g11-en1-pic-b.png"
+                },
+                {
+                  "label": "C",
+                  "url": "/assets/exam-media/g11-en1-pic-c.png"
+                },
+                {
+                  "label": "D",
+                  "url": "/assets/exam-media/g11-en1-pic-d.png"
+                }
+              ],
+              "explanation": "B: رشد سریع کودکان، A: هواپیما برای سفر سریع، D: تلفن برای مکالمه از راه دور، C: دوربین برای عکاسی.",
+              "difficulty": "easy",
+              "points": 4,
+              "tags": [
+                "تصویری",
+                "بخش B",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-c1",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "mcq",
+              "text": "بخش C — Choose the best answer:\n1. Nasireddin Toosi …….. Maragheh Observatory when he was studying the planets.",
+              "options": [
+                "studied",
+                "built",
+                "traveled",
+                "helped"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخ صحیح: built (نصیرالدین طوسی رصدخانه مراغه را ساخت).",
+              "difficulty": "medium",
+              "points": 1,
+              "tags": [
+                "چهارگزینه‌ای",
+                "بخش C",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-c2",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "mcq",
+              "text": "بخش C — Choose the best answer:\n2. We use …………. to take and keep pictures very easily.",
+              "options": [
+                "telephone",
+                "computer",
+                "camera",
+                "light bulb"
+              ],
+              "correct": [
+                2
+              ],
+              "explanation": "پاسخ صحیح: camera (دوربین عکاسی).",
+              "difficulty": "easy",
+              "points": 1,
+              "tags": [
+                "چهارگزینه‌ای",
+                "بخش C",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-c3",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "mcq",
+              "text": "بخش C — Choose the best answer:\n3. She is doing research in the ………………",
+              "options": [
+                "laboratory",
+                "library",
+                "building",
+                "street"
+              ],
+              "correct": [
+                0
+              ],
+              "explanation": "پاسخ صحیح: laboratory (آزمایشگاه).",
+              "difficulty": "easy",
+              "points": 1,
+              "tags": [
+                "چهارگزینه‌ای",
+                "بخش C",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-d1",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش D — کلمه مناسب را از کادر زیر انتخاب و تایپ کنید (یک کلمه اضافی است):\n`quit / give up  -  belief  -  thousands of  -  develop  -  solve  -  library`\n\nto find an answer to a problem : ………….",
+              "options": [],
+              "correct": [
+                "solve"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "معنی: پیدا کردن پاسخ برای یک مسئله → solve.",
+              "difficulty": "easy",
+              "points": 1,
+              "tags": [
+                "جای خالی",
+                "بخش D",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-d2",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش D — کلمه مناسب را از کادر زیر انتخاب و تایپ کنید (یک کلمه اضافی است):\n`quit / give up  -  belief  -  thousands of  -  develop  -  solve  -  library`\n\nto grow or change into a stronger, larger or better form : ………….",
+              "options": [],
+              "correct": [
+                "develop"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "معنی: رشد یا تبدیل شدن به حالت قوی‌تر و بهتر → develop.",
+              "difficulty": "easy",
+              "points": 1,
+              "tags": [
+                "جای خالی",
+                "بخش D",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-d3",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش D — کلمه مناسب را از کادر زیر انتخاب و تایپ کنید (یک کلمه اضافی است):\n`quit / give up  -  belief  -  thousands of  -  develop  -  solve  -  library`\n\nsomething that you believe : ………….",
+              "options": [],
+              "correct": [
+                "belief"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "معنی: چیزی که به آن باور دارید → belief.",
+              "difficulty": "easy",
+              "points": 1,
+              "tags": [
+                "جای خالی",
+                "بخش D",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-d4",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش D — کلمه مناسب را از کادر زیر انتخاب و تایپ کنید (یک کلمه اضافی است):\n`quit / give up  -  belief  -  thousands of  -  develop  -  solve  -  library`\n\nto stop doing something : ………….",
+              "options": [],
+              "correct": [
+                "quit"
+              ],
+              "acceptedAnswers": [
+                "give up",
+                "quit / give up",
+                "quit/give up"
+              ],
+              "explanation": "معنی: متوقف کردن انجام کاری → quit (یا give up).",
+              "difficulty": "easy",
+              "points": 1,
+              "tags": [
+                "جای خالی",
+                "بخش D",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-d5",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "descriptive",
+              "text": "بخش D — کلمه مناسب را از کادر زیر انتخاب و تایپ کنید (یک کلمه اضافی است):\n`quit / give up  -  belief  -  thousands of  -  develop  -  solve  -  library`\n\na large number of things or people : ………….",
+              "options": [],
+              "correct": [
+                "thousands of"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "معنی: تعداد زیادی از چیزها یا افراد → thousands of.",
+              "difficulty": "easy",
+              "points": 1,
+              "tags": [
+                "جای خالی",
+                "بخش D",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-e1",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "matching",
+              "text": "بخش E — دو نیمه جملات را به هم مطابقت دهید (Match two halves):",
+              "options": [
+                "After Edison lost his hearing ...",
+                "When scientists were working on problems ...",
+                "If you like to be successful ..."
+              ],
+              "correct": [
+                "he did not quit studying.",
+                "they did not give up.",
+                "you must not feel weak."
+              ],
+              "explanation": "1→b (he did not quit studying.)، 2→c (they did not give up.)، 3→a (you must not feel weak.).",
+              "difficulty": "medium",
+              "points": 1.5,
+              "tags": [
+                "تطبیقی",
+                "بخش E",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-f1",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "true_false",
+              "text": "بخش F — True / False:\n1) Edison finally lost his interest in inventing things.",
+              "options": [
+                "صحیح (True)",
+                "غلط (False)"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخ صحیح: False (ادیسون علاقه خود به اختراع را از دست نداد).",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "صحیح/غلط",
+                "بخش F",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-f2",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "true_false",
+              "text": "بخش F — True / False:\n2) Edison did not attend school at all.",
+              "options": [
+                "صحیح (True)",
+                "غلط (False)"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخ صحیح: False (او مدت کوتاهی به مدرسه رفت).",
+              "difficulty": "medium",
+              "points": 0.5,
+              "tags": [
+                "صحیح/غلط",
+                "بخش F",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t1-f3",
+              "examId": "exam-g11-en1-term-1",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+              "type": "true_false",
+              "text": "بخش F — True / False:\n3) Hard work is the key to scientists’ success.",
+              "options": [
+                "صحیح (True)",
+                "غلط (False)"
+              ],
+              "correct": [
+                0
+              ],
+              "explanation": "پاسخ صحیح: True (تلاش و پشتکار کلید موفقیت دانشمندان است).",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "صحیح/غلط",
+                "بخش F",
+                "آزمون ۱"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-1-1",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "A.1 — کلمه درست را بر اساس تعریف از کادر زیر بنویسید (یک کلمه اضافی است):\n`Quit – solve – scientist – inventor – famous`\n\n1.1) a person who makes new things : ………",
+              "options": [],
+              "correct": [
+                "inventor"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "پاسخنامه: Inventor (مخترع).",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Vocabulary",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-1-2",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "A.1 — کلمه درست را بر اساس تعریف از کادر زیر بنویسید (یک کلمه اضافی است):\n`Quit – solve – scientist – inventor – famous`\n\n1.2) to find an answer to a problem : ………",
+              "options": [],
+              "correct": [
+                "solve"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "پاسخنامه: Solve (حل کردن).",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Vocabulary",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-1-3",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "A.1 — کلمه درست را بر اساس تعریف از کادر زیر بنویسید (یک کلمه اضافی است):\n`Quit – solve – scientist – inventor – famous`\n\n1.3) a person who does research and finds facts : ………",
+              "options": [],
+              "correct": [
+                "scientist"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "پاسخنامه: Scientist (دانشمند).",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Vocabulary",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-1-4",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "A.1 — کلمه درست را بر اساس تعریف از کادر زیر بنویسید (یک کلمه اضافی است):\n`Quit – solve – scientist – inventor – famous`\n\n1.4) to stop doing something : ………",
+              "options": [],
+              "correct": [
+                "quit"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "پاسخنامه: Quit (متوقف کردن).",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Vocabulary",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-2-1",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "A.2 — جای خالی را با کلمه مناسب پر کنید (یک کلمه اضافی است):\n`doing research – invented – thousands of – develop – belief`\n\n2.1) There are ……… things I want to do.",
+              "options": [],
+              "correct": [
+                "thousands of"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "پاسخنامه: thousands of.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Vocabulary",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-2-2",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "A.2 — جای خالی را با کلمه مناسب پر کنید (یک کلمه اضافی است):\n`doing research – invented – thousands of – develop – belief`\n\n2.2) She is ……… on blood cells.",
+              "options": [],
+              "correct": [
+                "doing research"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "پاسخنامه: doing research.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Vocabulary",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-2-3",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "A.2 — جای خالی را با کلمه مناسب پر کنید (یک کلمه اضافی است):\n`doing research – invented – thousands of – develop – belief`\n\n2.3) Her ……… in Allah gave her hope during difficult times.",
+              "options": [],
+              "correct": [
+                "belief"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "پاسخنامه: belief.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Vocabulary",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-2-4",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "A.2 — جای خالی را با کلمه مناسب پر کنید (یک کلمه اضافی است):\n`doing research – invented – thousands of – develop – belief`\n\n2.4) This book can ……… your speaking skill.",
+              "options": [],
+              "correct": [
+                "develop"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "پاسخنامه: develop.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Vocabulary",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-3-1",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "A.3 — One Odd Out (کدام گزینه ناهماهنگ است؟):\n3.1)",
+              "options": [
+                "powerful",
+                "weak",
+                "strong",
+                "energetic"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخنامه: b) weak (بقیه هم‌خانواده مفهومی قدرت و انرژی هستند).",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Vocabulary",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-3-2",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "A.3 — One Odd Out (کدام گزینه ناهماهنگ است؟):\n3.2)",
+              "options": [
+                "observatory",
+                "library",
+                "laboratory",
+                "memory"
+              ],
+              "correct": [
+                3
+              ],
+              "explanation": "پاسخنامه: d) memory (بقیه مکان‌های علمی و پژوهشی هستند).",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Vocabulary",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-4-1",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "B.4 — Choose the best answer:\n4.1) I …………. on a difficult problem when the power went out.",
+              "options": [
+                "am working",
+                "worked",
+                "was working",
+                "will work"
+              ],
+              "correct": [
+                2
+              ],
+              "explanation": "پاسخنامه: c) was working (گذشته استمراری هنگام وقوع عمل کوتاه در گذشته).",
+              "difficulty": "medium",
+              "points": 0.5,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-4-2",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "B.4 — Choose the best answer:\n4.2) Mary Curry …………. found Uranium.",
+              "options": [
+                "herself",
+                "yourself",
+                "itself",
+                "himself"
+              ],
+              "correct": [
+                0
+              ],
+              "explanation": "پاسخنامه: a) herself (ضمیر تأکیدی مؤنث).",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-5-1",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "B.5 — شکل درست فعل را انتخاب کنید (مورد ۱ از ۸):\nIt was raining yesterday. I was **(sitting / sit)** in the living room.",
+              "options": [
+                "sitting",
+                "sit"
+              ],
+              "correct": [
+                0
+              ],
+              "explanation": "پاسخنامه: was sitting (گذشته استمراری).",
+              "difficulty": "easy",
+              "points": 0.25,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-5-2",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "B.5 — شکل درست فعل را انتخاب کنید (مورد ۲ از ۸):\nI **(watched / was watching)** a movie about a great scientist, Ghiath al-Din Jamshid Kashani.",
+              "options": [
+                "watched",
+                "was watching"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخنامه: was watching.",
+              "difficulty": "medium",
+              "points": 0.25,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-5-3",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "B.5 — شکل درست فعل را انتخاب کنید (مورد ۳ از ۸):\nJamshid **(is / was)** very interested in numbers and planets.",
+              "options": [
+                "is",
+                "was"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخنامه: was.",
+              "difficulty": "easy",
+              "points": 0.25,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-5-4",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "B.5 — شکل درست فعل را انتخاب کنید (مورد ۴ از ۸):\nActually, he **(invented / invent)** many interesting things...",
+              "options": [
+                "invented",
+                "invent"
+              ],
+              "correct": [
+                0
+              ],
+              "explanation": "پاسخنامه: invented.",
+              "difficulty": "easy",
+              "points": 0.25,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-5-5",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "B.5 — شکل درست فعل را انتخاب کنید (مورد ۵ از ۸):\n...when he **(was solving / solved)** math problems.",
+              "options": [
+                "was solving",
+                "solved"
+              ],
+              "correct": [
+                0
+              ],
+              "explanation": "پاسخنامه: was solving.",
+              "difficulty": "medium",
+              "points": 0.25,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-5-6",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "B.5 — شکل درست فعل را انتخاب کنید (مورد ۶ از ۸):\nSadly, this scientist **(has / had)** a very short life.",
+              "options": [
+                "has",
+                "had"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخنامه: had.",
+              "difficulty": "easy",
+              "points": 0.25,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-5-7",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "B.5 — شکل درست فعل را انتخاب کنید (مورد ۷ از ۸):\nSomeone **(was killing / killed)** him...",
+              "options": [
+                "was killing",
+                "killed"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخنامه: killed.",
+              "difficulty": "medium",
+              "points": 0.25,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-5-8",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "B.5 — شکل درست فعل را انتخاب کنید (مورد ۸ از ۸):\n...when he **(worked / was working)** in his observatory.",
+              "options": [
+                "worked",
+                "was working"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخنامه: was working.",
+              "difficulty": "medium",
+              "points": 0.25,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-6-1",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "B.6 — گفت‌وگو را کامل کنید:\n6.1)\nA: Were you reading a book when I came in?\nB: No, …………….",
+              "options": [],
+              "correct": [
+                "I wasn't"
+              ],
+              "acceptedAnswers": [
+                "I was not",
+                "B: I wasn't",
+                "no, I wasn't"
+              ],
+              "explanation": "پاسخنامه: B: I wasn't.",
+              "difficulty": "medium",
+              "points": 0.5,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-6-2",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "B.6 — دو جای خالی را به ترتیب با `/` بنویسید (مثال: `Was / Yes`):\n6.2)\nA: ………. Diana going to the gym by herself at this time yesterday?\nB: ………., She was.",
+              "options": [],
+              "correct": [
+                "Was / Yes"
+              ],
+              "acceptedAnswers": [
+                "Was, Yes",
+                "Was - Yes",
+                "Was Yes"
+              ],
+              "explanation": "پاسخنامه: A: Was ، B: Yes.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-6-3",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "B.6 — دو عبارت مناسب را به ترتیب با `/` بنویسید:\n6.3)\nA: ………. ………. Roya and Mahsa reading a book about famous scientist?\nB: They ………. ………. it in the library.",
+              "options": [],
+              "correct": [
+                "Where were / were reading"
+              ],
+              "acceptedAnswers": [
+                "Where were, were reading",
+                "Where were - were reading",
+                "Where were were reading"
+              ],
+              "explanation": "پاسخنامه: A: Where were ، B: were reading.",
+              "difficulty": "hard",
+              "points": 1,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-7-1",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "C.7 — حروف به‌هم‌ریخته را مرتب کنید و اسم بسازید:\n7.1) `geldenkwo`",
+              "options": [],
+              "correct": [
+                "knowledge"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "پاسخنامه: knowledge.",
+              "difficulty": "medium",
+              "points": 0.25,
+              "tags": [
+                "Writing",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-7-2",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "C.7 — حروف به‌هم‌ریخته را مرتب کنید و اسم بسازید:\n7.2) `lmepobr`",
+              "options": [],
+              "correct": [
+                "problem"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "پاسخنامه: problem.",
+              "difficulty": "easy",
+              "points": 0.25,
+              "tags": [
+                "Writing",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-7-3",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "C.7 — حروف به‌هم‌ریخته را مرتب کنید و اسم بسازید:\n7.3) `vtonienin`",
+              "options": [],
+              "correct": [
+                "invention"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "پاسخنامه: invention.",
+              "difficulty": "medium",
+              "points": 0.25,
+              "tags": [
+                "Writing",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-7-4",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "C.7 — حروف به‌هم‌ریخته را مرتب کنید و اسم بسازید:\n7.4) `fmosua`",
+              "options": [],
+              "correct": [
+                "famous"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "پاسخنامه: famous.",
+              "difficulty": "easy",
+              "points": 0.25,
+              "tags": [
+                "Writing",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-7-5",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "C.7 — حروف به‌هم‌ریخته را مرتب کنید و اسم بسازید:\n7.5) `tnepal`",
+              "options": [],
+              "correct": [
+                "planet"
+              ],
+              "acceptedAnswers": [],
+              "explanation": "پاسخنامه: planet.",
+              "difficulty": "easy",
+              "points": 0.25,
+              "tags": [
+                "Writing",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-8-1",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "C.8 — با کلمات به‌هم‌ریخته جمله درست بسازید:\n8.1) `the injured animal / they / trying hard / were / to save`",
+              "options": [],
+              "correct": [
+                "They were trying hard to save the injured animal"
+              ],
+              "acceptedAnswers": [
+                "They were trying hard to save the injured animal."
+              ],
+              "explanation": "پاسخنامه: They were trying hard to save the injured animal.",
+              "difficulty": "medium",
+              "points": 1.375,
+              "tags": [
+                "Writing",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-8-2",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "C.8 — با کلمات به‌هم‌ریخته جمله درست بسازید:\n8.2) `English / as a translator / worked / when / he / studying / Hassan / was / at university`",
+              "options": [],
+              "correct": [
+                "Hassan worked as a translator when he was studying English at university"
+              ],
+              "acceptedAnswers": [
+                "Hassan worked as a translator when he was studying English at university."
+              ],
+              "explanation": "پاسخنامه: Hassan worked as a translator when he was studying English at university.",
+              "difficulty": "hard",
+              "points": 1.375,
+              "tags": [
+                "Writing",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-9-1",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "C.9 — شکل درست فعل را انتخاب کنید:\n9.1) Unfortunately, he **(didn't like / wasn't liking)** reading newspapers.",
+              "options": [
+                "didn't like",
+                "wasn't liking"
+              ],
+              "correct": [
+                0
+              ],
+              "explanation": "پاسخنامه: didn't like (فعل حالتی است).",
+              "difficulty": "medium",
+              "points": 0.25,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-9-2",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "C.9 — شکل درست فعل را انتخاب کنید:\n9.2) I **(want / am wanting)** to go to the cinema tonight.",
+              "options": [
+                "want",
+                "am wanting"
+              ],
+              "correct": [
+                0
+              ],
+              "explanation": "پاسخنامه: want (فعل حالتی است).",
+              "difficulty": "easy",
+              "points": 0.25,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-9-3",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "C.9 — شکل درست فعل را انتخاب کنید:\n9.3) At 3 o'clock yesterday, I **(needed / was needing)** a taxi.",
+              "options": [
+                "needed",
+                "was needing"
+              ],
+              "correct": [
+                0
+              ],
+              "explanation": "پاسخنامه: needed (فعل حالتی است).",
+              "difficulty": "medium",
+              "points": 0.25,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-9-4",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "C.9 — شکل درست فعل را انتخاب کنید:\n9.4) She **(watches / is watching)** television at the moment.",
+              "options": [
+                "watches",
+                "is watching"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخنامه: is watching (به دلیل عبارت at the moment).",
+              "difficulty": "easy",
+              "points": 0.25,
+              "tags": [
+                "Grammar",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-10-1",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "Passage 1: One day Isaac Newton was reading a book under an apple tree when an apple fell out of the tree. Why did the apple fall? What makes things fall? Newton spent many years answering these questions by thinking and doing experiments. He finally made up the law of Gravity. His law also explained how planets move around the sun or how moons move around the planets. The reason that things fall toward the ground is that the earth we live on is so heavy that it pulls and absorbs things to itself by its great force.\n\n10.1) What law did Newton make?",
+              "options": [],
+              "correct": [
+                "He made up the law of Gravity"
+              ],
+              "acceptedAnswers": [
+                "He made up the law of gravity.",
+                "the law of gravity",
+                "law of gravity",
+                "He made the law of gravity",
+                "gravity"
+              ],
+              "explanation": "پاسخنامه: He made up the law of Gravity.",
+              "difficulty": "easy",
+              "points": 1,
+              "tags": [
+                "Reading",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-10-2",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "descriptive",
+              "text": "Passage 1: One day Isaac Newton was reading a book under an apple tree when an apple fell out of the tree. Why did the apple fall? What makes things fall? Newton spent many years answering these questions by thinking and doing experiments. He finally made up the law of Gravity. His law also explained how planets move around the sun or how moons move around the planets. The reason that things fall toward the ground is that the earth we live on is so heavy that it pulls and absorbs things to itself by its great force.\n\n10.2) What made him think about that law?",
+              "options": [],
+              "correct": [
+                "Falling of the apple from the tree to the ground made Newton think about the gravity law"
+              ],
+              "acceptedAnswers": [
+                "Falling of the apple from the tree to the ground made Newton think about the gravity law.",
+                "falling of the apple from the tree",
+                "an apple fell out of the tree",
+                "falling of the apple",
+                "an apple falling from the tree"
+              ],
+              "explanation": "پاسخنامه: Falling of the apple from the tree to the ground made Newton think about the gravity law.",
+              "difficulty": "medium",
+              "points": 1,
+              "tags": [
+                "Reading",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-10-3",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "true_false",
+              "text": "Passage 1: One day Isaac Newton was reading a book under an apple tree when an apple fell out of the tree. Why did the apple fall? What makes things fall? Newton spent many years answering these questions by thinking and doing experiments. He finally made up the law of Gravity. His law also explained how planets move around the sun or how moons move around the planets. The reason that things fall toward the ground is that the earth we live on is so heavy that it pulls and absorbs things to itself by its great force.\n\n10.3) He was doing an experiment under the tree.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخ صحیح: False (اصلاح‌شده از غلط تایپی «b.Fasle» در فایل پاسخنامه). او در حال کتاب خواندن بود.",
+              "difficulty": "easy",
+              "points": 0.375,
+              "tags": [
+                "Reading",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-10-4",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "true_false",
+              "text": "Passage 1: One day Isaac Newton was reading a book under an apple tree when an apple fell out of the tree. Why did the apple fall? What makes things fall? Newton spent many years answering these questions by thinking and doing experiments. He finally made up the law of Gravity. His law also explained how planets move around the sun or how moons move around the planets. The reason that things fall toward the ground is that the earth we live on is so heavy that it pulls and absorbs things to itself by its great force.\n\n10.4) He made the law of gravity after a few days.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخ صحیح: False (او سال‌های زیادی صرف پاسخ به این پرسش‌ها کرد).",
+              "difficulty": "easy",
+              "points": 0.375,
+              "tags": [
+                "Reading",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-10-5",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "true_false",
+              "text": "Passage 1: One day Isaac Newton was reading a book under an apple tree when an apple fell out of the tree. Why did the apple fall? What makes things fall? Newton spent many years answering these questions by thinking and doing experiments. He finally made up the law of Gravity. His law also explained how planets move around the sun or how moons move around the planets. The reason that things fall toward the ground is that the earth we live on is so heavy that it pulls and absorbs things to itself by its great force.\n\n10.5) His law explains how the earth pulls objects toward it.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "correct": [
+                0
+              ],
+              "explanation": "پاسخ صحیح: True.",
+              "difficulty": "easy",
+              "points": 0.375,
+              "tags": [
+                "Reading",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-10-6",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "true_false",
+              "text": "Passage 1: One day Isaac Newton was reading a book under an apple tree when an apple fell out of the tree. Why did the apple fall? What makes things fall? Newton spent many years answering these questions by thinking and doing experiments. He finally made up the law of Gravity. His law also explained how planets move around the sun or how moons move around the planets. The reason that things fall toward the ground is that the earth we live on is so heavy that it pulls and absorbs things to itself by its great force.\n\n10.6) Things fall to earth because the earth is heavier.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "correct": [
+                0
+              ],
+              "explanation": "پاسخ صحیح: True.",
+              "difficulty": "easy",
+              "points": 0.375,
+              "tags": [
+                "Reading",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-11-1",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "Passage 2: As a young boy, Edison was very interested in science. He was very energetic and always asked questions. Sadly, young Edison lost his hearing at the age of twelve. He did not attend school and learned science by reading books in the library himself.\n\n11.1) What does the word “Sadly” in line 2 mean?",
+              "options": [
+                "fortunately",
+                "unfortunately",
+                "because",
+                "in order to"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخنامه: B) unfortunately.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Reading",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-11-2",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "Passage 2: As a young boy, Edison was very interested in science. He was very energetic and always asked questions. Sadly, young Edison lost his hearing at the age of twelve. He did not attend school and learned science by reading books in the library himself.\n\n11.2) Where did Edison learn science?",
+              "options": [
+                "at school",
+                "in the library",
+                "in the laboratory",
+                "at home"
+              ],
+              "correct": [
+                1
+              ],
+              "explanation": "پاسخنامه: B) in the library.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Reading",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            },
+            {
+              "id": "g11-en1-t2-11-3",
+              "examId": "exam-g11-en1-term-2",
+              "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+              "type": "mcq",
+              "text": "Passage 2: As a young boy, Edison was very interested in science. He was very energetic and always asked questions. Sadly, young Edison lost his hearing at the age of twelve. He did not attend school and learned science by reading books in the library himself.\n\n11.3) How did Edison learn science?",
+              "options": [
+                "by reading books",
+                "by doing experiments",
+                "by doing research",
+                "all above"
+              ],
+              "correct": [
+                0
+              ],
+              "explanation": "پاسخنامه: A) by reading books.",
+              "difficulty": "easy",
+              "points": 0.5,
+              "tags": [
+                "Reading",
+                "آزمون ۲"
+              ],
+              "isActive": true,
+              "revision": 1,
+              "updatedAt": "2026-12-27T18:37:50.249Z"
+            }
+          ]
+        },
+        {
+          "id": "g11-english-2-ch2",
+          "number": 2,
+          "title": "فصل دوم: Healthy Lifestyle & Gerunds",
+          "description": "محتوای این بخش آماده تعریف سؤال یا ورود از فایل PDF در پنل مدیریت است.",
+          "difficulty": "medium",
+          "isPublished": true,
+          "questions": []
+        }
+      ]
+    }
+  ],
+  "subjectImages": [
+    {
+      "id": "img-g10-it-services",
+      "subjectId": "g10-it-services",
+      "url": "/assets/subjects/g10-it-services.svg",
+      "fileName": "g10-it-services.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g10-maintenance",
+      "subjectId": "g10-maintenance",
+      "url": "/assets/subjects/g10-maintenance.svg",
+      "fileName": "g10-maintenance.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g10-foundation",
+      "subjectId": "g10-foundation",
+      "url": "/assets/subjects/g10-foundation.svg",
+      "fileName": "g10-foundation.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g10-math-1",
+      "subjectId": "g10-math-1",
+      "url": "/assets/subjects/g10-math-1.svg",
+      "fileName": "g10-math-1.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g10-physics",
+      "subjectId": "g10-physics",
+      "url": "/assets/subjects/g10-physics.svg",
+      "fileName": "g10-physics.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g10-workplace",
+      "subjectId": "g10-workplace",
+      "url": "/assets/subjects/g10-workplace.svg",
+      "fileName": "g10-workplace.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g10-dini-1",
+      "subjectId": "g10-dini-1",
+      "url": "/assets/subjects/g10-dini-1.svg",
+      "fileName": "g10-dini-1.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g10-farsi-1",
+      "subjectId": "g10-farsi-1",
+      "url": "/assets/subjects/g10-farsi-1.svg",
+      "fileName": "g10-farsi-1.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g10-media-literacy",
+      "subjectId": "g10-media-literacy",
+      "url": "/assets/subjects/g10-media-literacy.svg",
+      "fileName": "g10-media-literacy.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g10-english-1",
+      "subjectId": "g10-english-1",
+      "url": "/assets/subjects/g10-english-1.svg",
+      "fileName": "g10-english-1.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g11-web-design",
+      "subjectId": "g11-web-design",
+      "url": "/assets/subjects/g11-web-design.svg",
+      "fileName": "g11-web-design.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g11-content-creation",
+      "subjectId": "g11-content-creation",
+      "url": "/assets/subjects/g11-content-creation.svg",
+      "fileName": "g11-content-creation.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g11-chemistry",
+      "subjectId": "g11-chemistry",
+      "url": "/assets/subjects/g11-chemistry.svg",
+      "fileName": "g11-chemistry.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g11-math-2",
+      "subjectId": "g11-math-2",
+      "url": "/assets/subjects/g11-math-2.svg",
+      "fileName": "g11-math-2.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g11-entrepreneurship",
+      "subjectId": "g11-entrepreneurship",
+      "url": "/assets/subjects/g11-entrepreneurship.svg",
+      "fileName": "g11-entrepreneurship.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g11-modern-tech",
+      "subjectId": "g11-modern-tech",
+      "url": "/assets/subjects/g11-modern-tech.svg",
+      "fileName": "g11-modern-tech.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g11-farsi-2",
+      "subjectId": "g11-farsi-2",
+      "url": "/assets/subjects/g11-farsi-2.svg",
+      "fileName": "g11-farsi-2.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g11-environment",
+      "subjectId": "g11-environment",
+      "url": "/assets/subjects/g11-environment.svg",
+      "fileName": "g11-environment.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g11-history",
+      "subjectId": "g11-history",
+      "url": "/assets/subjects/g11-history.svg",
+      "fileName": "g11-history.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g11-dini-2",
+      "subjectId": "g11-dini-2",
+      "url": "/assets/subjects/g11-dini-2.svg",
+      "fileName": "g11-dini-2.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    },
+    {
+      "id": "img-g11-english-2",
+      "subjectId": "g11-english-2",
+      "url": "/assets/subjects/g11-english-2.svg",
+      "fileName": "g11-english-2.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1800,
+      "isCustomUpload": false,
+      "uploadedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": null
+    }
+  ],
+  "exams": [
+    {
+      "id": "exam-g11-en1-term-1",
+      "gradeId": "11",
+      "subjectId": "g11-english-2",
+      "unitId": "g11-english-2-ch1",
+      "title": "آزمون شبیه‌ساز ترم ۱ — زبان انگلیسی یازدهم (درس اول)",
+      "description": "شامل بخش‌های واژگان، تطبیق تصاویر، چهارگزینه‌ای، جای خالی، تطبیق جملات و صحیح/غلط (۲۰ نمره).",
+      "mode": "simulator",
+      "scope": "unit",
+      "durationMinutes": 35,
+      "questionCount": 23,
+      "difficulty": "mixed",
+      "isPublished": true,
+      "questionIds": [
+        "g11-en1-t1-a1",
+        "g11-en1-t1-a2",
+        "g11-en1-t1-a3",
+        "g11-en1-t1-a4",
+        "g11-en1-t1-a5",
+        "g11-en1-t1-a6",
+        "g11-en1-t1-a7",
+        "g11-en1-t1-a8",
+        "g11-en1-t1-a9",
+        "g11-en1-t1-a10",
+        "g11-en1-t1-b1",
+        "g11-en1-t1-c1",
+        "g11-en1-t1-c2",
+        "g11-en1-t1-c3",
+        "g11-en1-t1-d1",
+        "g11-en1-t1-d2",
+        "g11-en1-t1-d3",
+        "g11-en1-t1-d4",
+        "g11-en1-t1-d5",
+        "g11-en1-t1-e1",
+        "g11-en1-t1-f1",
+        "g11-en1-t1-f2",
+        "g11-en1-t1-f3"
+      ],
+      "sourcePdfJobId": "pdfjob-g11-en1-term-1",
+      "createdAt": "2026-12-27T18:37:50.249Z"
+    },
+    {
+      "id": "exam-g11-en1-term-2",
+      "gradeId": "11",
+      "subjectId": "g11-english-2",
+      "unitId": "g11-english-2-ch1",
+      "title": "آزمون شبیه‌ساز ترم ۲ — زبان انگلیسی یازدهم (درس اول)",
+      "description": "شامل بخش‌های Vocabulary، Grammar، Writing Skill و Reading Skill بر اساس فایل PDF دوم (۲۰ نمره).",
+      "mode": "simulator",
+      "scope": "unit",
+      "durationMinutes": 45,
+      "questionCount": 43,
+      "difficulty": "mixed",
+      "isPublished": true,
+      "questionIds": [
+        "g11-en1-t2-1-1",
+        "g11-en1-t2-1-2",
+        "g11-en1-t2-1-3",
+        "g11-en1-t2-1-4",
+        "g11-en1-t2-2-1",
+        "g11-en1-t2-2-2",
+        "g11-en1-t2-2-3",
+        "g11-en1-t2-2-4",
+        "g11-en1-t2-3-1",
+        "g11-en1-t2-3-2",
+        "g11-en1-t2-4-1",
+        "g11-en1-t2-4-2",
+        "g11-en1-t2-5-1",
+        "g11-en1-t2-5-2",
+        "g11-en1-t2-5-3",
+        "g11-en1-t2-5-4",
+        "g11-en1-t2-5-5",
+        "g11-en1-t2-5-6",
+        "g11-en1-t2-5-7",
+        "g11-en1-t2-5-8",
+        "g11-en1-t2-6-1",
+        "g11-en1-t2-6-2",
+        "g11-en1-t2-6-3",
+        "g11-en1-t2-7-1",
+        "g11-en1-t2-7-2",
+        "g11-en1-t2-7-3",
+        "g11-en1-t2-7-4",
+        "g11-en1-t2-7-5",
+        "g11-en1-t2-8-1",
+        "g11-en1-t2-8-2",
+        "g11-en1-t2-9-1",
+        "g11-en1-t2-9-2",
+        "g11-en1-t2-9-3",
+        "g11-en1-t2-9-4",
+        "g11-en1-t2-10-1",
+        "g11-en1-t2-10-2",
+        "g11-en1-t2-10-3",
+        "g11-en1-t2-10-4",
+        "g11-en1-t2-10-5",
+        "g11-en1-t2-10-6",
+        "g11-en1-t2-11-1",
+        "g11-en1-t2-11-2",
+        "g11-en1-t2-11-3"
+      ],
+      "sourcePdfJobId": "pdfjob-g11-en1-term-2",
+      "createdAt": "2026-12-27T18:37:50.249Z"
+    }
+  ],
+  "users": [],
+  "sessions": {},
+  "attempts": [],
+  "wrongAnswers": [],
+  "pdfImportJobs": [
+    {
+      "id": "pdfjob-g11-en1-term-1",
+      "title": "آزمون شبیه‌ساز ترم ۱ — زبان انگلیسی یازدهم (درس اول)",
+      "questionFileName": "term-exam-1-grade11-english-lesson1.pdf",
+      "questionFileStoredName": "g11-en1-term-exam-1.pdf",
+      "questionFileSizeBytes": 399360,
+      "answerFileName": null,
+      "answerFileStoredName": null,
+      "answerFileSizeBytes": null,
+      "extractedQuestionText": "این فایل شامل ۴ صفحه (صفحات ۱ و ۲ سؤالات، صفحات ۳ و ۴ پاسخنامه) بوده و ۲۳ سؤال (مجموع ۲۰ نمره) از جمله بخش تصویری استخراج و در بانک سؤالات ثبت شده‌اند.",
+      "extractedAnswerText": "پاسخنامه کامل از صفحات ۳ و ۴ فایل PDF اول استخراج و با سؤالات تطبیق داده شده است.",
+      "pageCount": 4,
+      "noTextDetected": false,
+      "draftQuestions": [],
+      "gradeId": "11",
+      "subjectId": "g11-english-2",
+      "unitId": "g11-english-2-ch1",
+      "examId": "exam-g11-en1-term-1",
+      "status": "approved",
+      "createdAt": "2026-12-27T18:37:50.249Z",
+      "updatedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": "system-seed",
+      "approvedCount": 23
+    },
+    {
+      "id": "pdfjob-g11-en1-term-2",
+      "title": "آزمون شبیه‌ساز ترم ۲ — زبان انگلیسی یازدهم (درس اول)",
+      "questionFileName": "term-exam-2-grade11-english-lesson1.pdf",
+      "questionFileStoredName": "g11-en1-term-exam-2.pdf",
+      "questionFileSizeBytes": 294912,
+      "answerFileName": null,
+      "answerFileStoredName": null,
+      "answerFileSizeBytes": null,
+      "extractedQuestionText": "این فایل شامل ۶ صفحه (صفحات ۱ تا ۴ سؤالات، صفحات ۴ تا ۶ پاسخنامه) بوده و ۴۳ سؤال با نمره‌بندی ۲۰ نمره‌ای استخراج و ثبت شده‌اند.",
+      "extractedAnswerText": "پاسخنامه کامل از صفحات ۴ تا ۶ فایل PDF دوم استخراج شده (غلط تایپی b.Fasle در سؤال 10.3 به False اصلاح شده است).",
+      "pageCount": 6,
+      "noTextDetected": false,
+      "draftQuestions": [],
+      "gradeId": "11",
+      "subjectId": "g11-english-2",
+      "unitId": "g11-english-2-ch1",
+      "examId": "exam-g11-en1-term-2",
+      "status": "approved",
+      "createdAt": "2026-12-27T18:37:50.249Z",
+      "updatedAt": "2026-12-27T18:37:50.249Z",
+      "uploadedBy": "system-seed",
+      "approvedCount": 43
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "audit-1798396670250-2c74",
+      "action": "exam_create",
+      "actorUserId": null,
+      "actorName": "سامانه",
+      "targetType": "system",
+      "targetId": "v4-migration",
+      "summary": "به‌روزرسانی به ساختار نسخه ۴: پشتیبان‌گیری خودکار، خالی کردن محتوای پودمان‌ها و ایجاد ۲ آزمون شبیه‌ساز ترم زبان انگلیسی یازدهم (درس اول).",
+      "createdAt": "2026-12-27T18:37:50.250Z"
+    }
+  ]
+}

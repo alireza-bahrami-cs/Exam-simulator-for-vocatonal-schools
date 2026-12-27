@@ -1,0 +1,6 @@
+{
+  "name": "آزمون‌یار هنرستان",
+  "description": "سامانه سبک و آرامش‌بخش شبیه‌سازی آزمون، تمرین پودمانی و پایش پیشرفت روزانه برای هنرجویان پایه دهم و یازدهم",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
